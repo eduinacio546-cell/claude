@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "sineiro",
+  "version": "${version}",
+  "name": "O Sineiro",
+  "description": "Terror: fuja do Hospital Santa Cinza ou da floresta.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["br.sineiro.Sineiro"],
+    "client": ["br.sineiro.client.SineiroClient"]
+  },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4.1", "java": ">=25", "fabric-api": "*" }
+}
